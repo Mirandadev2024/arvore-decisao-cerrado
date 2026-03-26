@@ -1,6 +1,26 @@
 Projeto: Classificação de Espécies Savânicas vs Florestais com árvore de decisão
 
-Descrição:
+
+
+Problematização:
+
+
+
+O Cerrado é a savana mais biodiversa do planeta. Algumas fitofisionomias vêm passando por processos de adensamento florestal, nos quais espécies típicas de savanas abertas são gradualmente substituídas por espécies florestais, resultando em perda significativa da biodiversidade associada a ambientes abertos.
+
+
+
+Modelos capazes de classificar espécies como florestais (adensantes) ou não florestais (não adensantes) podem contribuir para a detecção precoce desse processo. Isso é especialmente útil quando a classificação pode ser feita com base em atributos ecológicos mais facilmente mensuráveis.
+
+
+
+Métodos de classificação supervisionada são particularmente adequados para esse tipo de problema, embora seu desenvolvimento e aplicação nesse contexto ainda sejam incipientes.
+
+
+
+Descrição: 
+
+
 
 Este projeto tem como objetivo prever se uma espécie arbórea é savânica ou florestal com base em atributos morfológicos e ecológicos usando árvores de decisão (Decision Trees) em R.
 
@@ -17,7 +37,8 @@ O dataset contém informações sobre espécies com colunas como: AlturaMaxima, 
 e a coluna da categoria que desejamos prever: Savanica (se a espécie é savânica ou florestal).
 
 
-Observação: 
+
+Observação:
 
 Prévia à modelagem, foi necessário assegurar a correta tipagem das variáveis, convertendo as variáveis contínuas em formato numérico (ex.: DensidadeMadeira) e as variáveis categóricas em fatores.
 Os scripts foram adaptados para ingestão de dados a partir de um banco SQLite, utilizando os pacotes DBI e RSQLite. Essa abordagem permite escalonar a amostra para modelagens futuras, mantendo a coerência dos tipos de dados originais mediante a aplicação de consultas SQL estruturadas e coerção explícita de tipos.
@@ -28,11 +49,11 @@ Ao rodar o modelo, poderá se perceber que esse consegue identificar espécies s
 Melhor variável preditiva: Toleranteaumidade.
 Limitação: tamanho reduzido da amostra e leve viés para florestais (pois são a maioria das espécies nos dados originais).
 
-Próximos passos: 
+Próximos passos:
 
 Variar os hiperparâmetros empregados nos scripts, pois configuram apenas um teste inicial.
 
-testar Random Forest 
+testar Random Forest
 
 Aumentar a amostra.
 
