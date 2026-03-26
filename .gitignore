@@ -1,0 +1,18 @@
+# Banco de dados
+meu_banco.db
+
+# Modelos salvos
+modelo_arvore.rds
+
+# Histórico do R
+.Rhistory
+
+# Projeto RStudio
+UrbanTrees.Rproj
+.Rproj.user
+
+# Workspace do R
+.RData
+
+#pasta de resultados
+resultados
